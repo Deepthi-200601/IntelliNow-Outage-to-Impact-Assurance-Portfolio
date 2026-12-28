@@ -1,0 +1,12 @@
+# Never commit local credentials, raw instance exports, or raw recordings.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mp4
+*.mov
+*.xml
+*.zip
+.DS_Store
+Thumbs.db
